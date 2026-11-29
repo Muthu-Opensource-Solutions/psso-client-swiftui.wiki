@@ -287,7 +287,7 @@ Watch the end-to-end video demonstration of this workflow in action:
 > **Instant Evaluation Available**:  
 > You can test the **OpenID Connect (OIDC) Web-Based Authentication workflow with Google** immediately without standing up your own proxy server or configuring a Google Cloud Console application.  
 > 
-> Deploy the **[Test profile](https://github.com/Muthu-Opensource-Solutions/psso-client-swiftui/blob/dev_v_1.3/docs/mdm-profiles/Google%20OpenID%20-%20PSSO%20-%20muthu-opensource-solutions.duckdns.org.mobileconfig)** below to your test Mac (running **macOS 27.0** or later) along with the `psso-client-swiftui.pkg` installer. It is pre-configured to connect to our public evaluation proxy server (`muthu-opensource-solutions.duckdns.org`). that has active deployment of companion server 
+> Deploy the **[Test profile](https://github.com/Muthu-Opensource-Solutions/psso-client-swiftui/blob/main/docs/mdm-profiles/Google%20OpenID%20-%20PSSO%20-%20muthu-opensource-solutions.duckdns.org.mobileconfig)** below to your test Mac (running **macOS 27.0** or later) along with the `psso-client-swiftui.pkg` installer. It is pre-configured to connect to our public evaluation proxy server (`muthu-opensource-solutions.duckdns.org`). that has active deployment of companion server 
 
 ---
 
