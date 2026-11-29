@@ -1,5 +1,3 @@
-# Setup Guidelines PSSO‐IdP‐Proxy Tool ( OpenID Connect ‐ OIDC Workflow )
-
 This guide covers the setup, deployment, and administration of the **OpenID Connect (OIDC) Web-Based Authentication Workflow** using **psso-client-swiftui** and the companion **psso-idp-proxy-server-java** proxy server.
 
 ---
