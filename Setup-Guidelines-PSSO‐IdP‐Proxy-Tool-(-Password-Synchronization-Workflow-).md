@@ -1,5 +1,3 @@
-# Setup Guidelines PSSO‐IdP‐Proxy Tool ( Password Synchronization Workflow )
-
 This guide covers the setup, deployment, and administration of the **Password Synchronization Workflow** using **psso-client-swiftui** and the companion **psso-idp-proxy-server-java** proxy server.
 
 ---
