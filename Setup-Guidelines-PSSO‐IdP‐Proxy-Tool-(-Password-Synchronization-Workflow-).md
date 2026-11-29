@@ -17,7 +17,7 @@ Before deploying this workflow, ensure your environment meets the following requ
 
 ## 1. Deploy the Application Package
 
-1. Download the latest `.pkg` installer from the [GitHub Releases](https://github.com/Muthu-Opensource-Solutions/psso-client-swiftui/releases) section of this repository and distribute to target Macs via your MDM (Jamf Pro, Intune, Endpoint Central, Mosyle, etc.).
+Download the latest `.pkg` installer from the [GitHub Releases](https://github.com/Muthu-Opensource-Solutions/psso-client-swiftui/releases) section of this repository and distribute to target Macs via your MDM (Jamf Pro, Intune, Endpoint Central, Mosyle, etc.).
 
 ---
 
