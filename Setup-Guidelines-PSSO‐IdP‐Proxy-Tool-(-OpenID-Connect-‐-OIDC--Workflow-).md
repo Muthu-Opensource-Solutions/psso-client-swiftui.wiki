@@ -1,0 +1,1 @@
+This Page Contains Detailed Instructions on Configuring PSSO‐IdP‐Proxy Tool with OpenID Connect - OIDC  Workflow
