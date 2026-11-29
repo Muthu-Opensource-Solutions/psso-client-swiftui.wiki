@@ -1,0 +1,1 @@
+This Page Contains a Detailed Guide on Configuring the PSSO-IdP-Proxy Tool with Password Synchronization Workflow
